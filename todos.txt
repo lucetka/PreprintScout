@@ -1,0 +1,4 @@
+To isolate true preprint-to-journal conversion in Mode B without extra API calls: 
+add a one-line client-side filter on PreprintReposInLocations for true preprint servers (biorxiv|medrxiv|arxiv|chemrxiv|ssrn|preprints.org|research square)?
+
+
